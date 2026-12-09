@@ -1,20 +1,20 @@
 {
-  "name": "authres",
-  "package": "authres",
-  "version": "1.0.0",
-  "title": "مكتبة authres — مكتبة authres للغة APL للغة APL",
-  "description": "مكتبة authres للغة APL. كلمات عربية للغة APL تلف حزمة authres.",
-  "entry": "authres_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "authres"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "authres"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-authres"
+ "name": "authres",
+ "package": "authres",
+ "version": "1.0.0",
+ "title": "مكتبة authres للغة APL",
+ "description": "مكتبة authres للغة APL. كلمات عربية للغة APL تلف حزمة authres.",
+ "entry": "authres_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "authres"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "authres"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-authres"
 }
