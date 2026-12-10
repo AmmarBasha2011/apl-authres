@@ -3,7 +3,7 @@
  "package": "authres",
  "version": "1.0.0",
  "title": "مكتبة authres للغة APL",
- "description": "مكتبة authres للغة APL. كلمات عربية للغة APL تلف حزمة authres.",
+ "description": "قراءة ترويسات نتائج المصادقة في البريد بأسماء عربية: تحليلها ونتائج ARC.",
  "entry": "authres_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
